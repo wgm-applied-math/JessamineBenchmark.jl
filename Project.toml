@@ -1,6 +1,6 @@
 name = "JessamineBenchmark"
 uuid = "4c66c1a2-cf32-41e3-97ee-2f0fbe2507d0"
-version = "0.4.0"
+version = "0.4.1"
 authors = ["W. Garrett Mitchener <mitchenerg@charleston.edu> and others"]
 
 [workspace]
@@ -27,9 +27,9 @@ Revise = "295af30f-e4ad-537b-8983-00126c2a3abe"
 TOML = "fa267f1f-6049-4f14-aa54-33bafae1ed76"
 
 [sources]
-Jessamine = {rev = "v0.4.0", url = "https://github.com/wgm-applied-math/Jessamine.jl.git"}
-JessamineSymbolics = {rev = "v0.4.0", url = "https://github.com/wgm-applied-math/JessamineSymbolics.jl.git"}
-JessamineCLI = {rev = "v0.4.0", url = "https://github.com/wgm-applied-math/JessamineCLI.jl.git"}
+Jessamine = {rev = "v0.4.1", url = "https://github.com/wgm-applied-math/Jessamine.jl.git"}
+JessamineSymbolics = {rev = "v0.4.1", url = "https://github.com/wgm-applied-math/JessamineSymbolics.jl.git"}
+JessamineCLI = {rev = "v0.4.1", url = "https://github.com/wgm-applied-math/JessamineCLI.jl.git"}
 
 [compat]
 Aqua = "0.8.16"
@@ -41,9 +41,9 @@ Distributions = "0.25.126"
 FileIO = "1.19.0"
 JLD2 = "0.6.4"
 JSON = "1.6.0"
-Jessamine = "0.4.0"
-JessamineCLI = "0.4.0"
-JessamineSymbolics = "0.4.0"
+Jessamine = "0.4.1"
+JessamineCLI = "0.4.1"
+JessamineSymbolics = "0.4.1"
 Logging = "1.11.0"
 Pkg = "1.12.1"
 Printf = "1.11.0"
